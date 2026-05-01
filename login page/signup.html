@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style1.css">
+    <title>Create Account | CyberGate</title>
+</head>
+<body>
+
+ <div class="square-wrapper">
+    <div class="rotating-border"></div>
+    
+    <div class="register-box">
+        <h2 class="register-title">Register</h2>
+        
+        <!-- FIX: Added action="thankyou.html" and method="GET" -->
+        <form id="signupForm" action="thankyou.html" method="GET">
+            
+            <!-- Full Name Input -->
+            <div class="input-group">
+                <svg class="input-icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                <input type="text" id="fullname" name="fullname" placeholder="FULL IDENTITY" required>
+            </div>
+
+            <!-- Neural Email Input -->
+            <div class="input-group">
+                <svg class="input-icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.89 2 1.99 2H20c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                <input type="email" id="email" name="email" placeholder="NEURAL EMAIL" required>
+            </div>
+
+            <!-- Create Access Code Input -->
+            <div class="input-group">
+                <svg class="input-icon" viewBox="0 0 24 24"><path d="M12 2C9.24 2 7 4.24 7 7v3H6c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-8c0-1.1-.9-2-2-2h-1V7c0-2.76-2.24-5-5-5zm1 10c0 .55-.45 1-1 1s-1-.45-1-1v-4c0-.55.45-1 1-1s1 .45 1 1v4z"/></svg>
+                <input type="password" id="pass" name="password" placeholder="ACCESS CODE" required>
+            </div>
+
+            <!-- Confirm Access Code Input -->
+            <div class="input-group">
+                <svg class="input-icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
+                <input type="password" id="confirmpass" placeholder="CONFIRM CODE" required>
+            </div>
+
+            <!-- Power Button style -->
+            <button type="submit" class="power-button">
+                <span>Initialize Protocol</span>
+                <svg class="power-icon" viewBox="0 0 24 24"><path d="M16.56 5.44L15.11 6.89C16.84 8.62 17.92 11 17.92 13.5V13.5C17.92 17.9 14.32 21.5 10 21.5C5.68 21.5 2.08 17.9 2.08 13.5V13.5C2.08 11 3.16 8.62 4.89 6.89L3.44 5.44C1.3 7.58 0 10.49 0 13.5C0 19.58 4.48 24 10 24S20 19.58 20 13.5C20 10.49 18.7 7.58 16.56 5.44zM9 0h2v12H9z"/></svg>
+            </button>
+
+            <!-- Bottom UI links -->
+            <div class="bottom-links">
+                <a href="#">Social ID Link</a>
+                <a href="#">Help Protocol</a>
+            </div>
+
+            <p class="login-prompt">Already a member? <a href="login.html">Login</a></p>
+        </form>
+    </div>
+ </div>   
+ <script src="scrpt.js"></script>
+</body>
+</html>

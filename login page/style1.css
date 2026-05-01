@@ -1,0 +1,105 @@
+/* --- Global Aesthetic Adjustments --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background-color: #081220; display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; font-family: 'Consolas', 'Courier New', monospace; }
+
+/* Changed to square dimensions and removed 50% border-radius */
+.square-wrapper { 
+    position: relative; 
+    width: 400px; 
+    height: 500px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    background: #081220;
+    overflow: hidden; 
+    border-radius: 20px; /* Slight rounding for a modern tech look */
+}
+
+/* Rotating Square Border Animation */
+.rotating-border {
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(#00f5ff, transparent, transparent, #00f5ff);
+    animation: rotate 4s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* --- Register Box Layout --- */
+/* Removed border-radius: 50% to make it a square/rectangle */
+.register-box { 
+    position: absolute; 
+    inset: 4px; /* Creates the border width */
+    background: rgba(13, 22, 36, 0.95); 
+    border-radius: 18px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    z-index: 2; 
+    padding: 30px; 
+    color: #fff; 
+    text-align: center; 
+}
+
+/* --- Register Title --- */
+.register-title { color: #00f5ff; text-transform: uppercase; letter-spacing: 3px; font-size: 26px; margin-bottom: 5px; text-shadow: 0 0 15px #00f5ff; }
+
+/* --- Complex High-Tech Inputs --- */
+.register-box form { width: 100%; display: flex; flex-direction: column; align-items: center; margin-top: 15px; }
+
+.input-group { position: relative; width: 90%; margin: 8px 0; display: flex; align-items: center; }
+
+.register-box input { 
+    width: 100%; 
+    padding: 12px 15px 12px 50px; 
+    background-color: #091220; 
+    border-radius: 8px; 
+    border: 2px solid rgba(0, 245, 255, 0.3); 
+    color: #fff; 
+    outline: none; 
+    font-size: 14px; 
+    text-align: left; 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+    transition: 0.3s ease; 
+    background-image: linear-gradient(135deg, rgba(0, 245, 255, 0.05) 0%, rgba(0, 245, 255, 0) 60%);
+}
+
+.register-box input:focus { border-color: #00f5ff; box-shadow: 0 0 15px rgba(0, 245, 255, 0.5); }
+
+.input-icon { position: absolute; left: 15px; width: 22px; height: 22px; fill: #00f5ff; opacity: 0.8; }
+
+/* --- POWER BUTTON --- */
+.power-button { 
+    position: relative; 
+    width: 90%; 
+    margin-top: 20px; 
+    padding: 15px; 
+    background: radial-gradient(circle at 10% 10%, #fff 0%, #00f5ff 100%); 
+    border: none; 
+    cursor: pointer; 
+    color: #131e32; 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+    font-weight: bold; 
+    border-radius: 10px; 
+    transition: 0.3s; 
+    box-shadow: 0 0 20px rgba(0, 245, 255, 0.6);
+}
+
+.power-button:hover { box-shadow: 0 0 30px #00f5ff; transform: scale(1.02); }
+
+.power-icon { position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; fill: #131e32; }
+
+/* --- Bottom UI links --- */
+.bottom-links { display: flex; justify-content: space-between; width: 90%; margin-top: 20px; }
+.bottom-links a { text-decoration: none; color: rgba(255, 255, 255, 0.7); font-size: 11px; transition: 0.3s; }
+.bottom-links a:hover { color: #00f5ff; }
+
+.login-prompt { margin-top: 15px; font-size: 12px; color: #aaa; }
+.login-prompt a { color: #00f5ff; text-decoration: none; font-weight: bold; }
